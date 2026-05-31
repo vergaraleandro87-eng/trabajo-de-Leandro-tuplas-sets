@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Trabajo de Tuplas y Sets</title>
+
+<style>
+
+body{
+    font-family: Arial, sans-serif;
+    background:#f4f6f9;
+    margin:0;
+    padding:0;
+}
+
+header{
+    background:#0d47a1;
+    color:white;
+    text-align:center;
+    padding:30px;
+}
+
+section{
+    width:90%;
+    max-width:1100px;
+    margin:20px auto;
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 2px 8px rgba(0,0,0,0.1);
+}
+
+h2{
+    color:#0d47a1;
+}
+
+.imagenes{
+    display:flex;
+    flex-wrap:wrap;
+    gap:20px;
+    justify-content:center;
+}
+
+.imagenes img{
+    width:300px;
+    border-radius:8px;
+}
+
+pre{
+    background:#1e1e1e;
+    color:white;
+    padding:15px;
+    border-radius:8px;
+    overflow-x:auto;
+}
+
+footer{
+    background:#0d47a1;
+    color:white;
+    text-align:center;
+    padding:15px;
+    margin-top:20px;
+}
+
+</style>
+
+</head>
+<body>
+
+<header>
+    <h1>Trabajo de Tuplas y Sets en Python</h1>
+    <p>leandro rafael vergara oviedo 😊</p>
+</header>
+
+<section>
+
+<h2>Evidencias del Cuaderno</h2>
+
+<div class="imagenes">
+    <img src="imagenes/WhatsApp Image 2026-05-31 at 3.54.24 PM.jpeg" alt="Foto 1">
+    <img src="imagenes/WhatsApp Image 2026-05-31 at 3.55.18 PM.jpeg" alt="Foto 2">
+    <img src="imagenes/WhatsApp Image 2026-05-31 at 3.55.22 PM.jpeg" alt="Foto 3">
+</div>
+
+</section>
+
+<section>
+
+<h2>Parte 1 - Tuplas</h2>
+
+<h3>Ejercicio 1: Configuración de Servidor</h3>
+
+<pre>
+config_servidor = ("192.168.10.5", 8080, True)
+
+puerto = config_servidor[1]
+
+print(f"Servidor configurado en el puerto: {puerto}")
+</pre>
+
+<h3>Ejercicio 2: Índices Negativos</h3>
+
+<pre>
+trimestre = ("Enero", "Febrero", "Marzo")
+
+ultimo_mes = trimestre[-1]
+
+print(f"El último mes del trimestre es: {ultimo_mes}")
+</pre>
+
+<h3>Ejercicio 3: Desempaquetado</h3>
+
+<pre>
+registro = ("id_402", "Diriamba", "Profesor")
+
+id_usuario, ciudad, rol = registro
+
+print(f"El usuario con ID {id_usuario} trabaja como {rol} en {ciudad}.")
+</pre>
+
+<h3>Ejercicio 4: Método count()</h3>
+
+<pre>
+muestras = (22, 25, 22, 26, 22, 23, 24)
+
+frecuencia_22 = muestras.count(22)
+
+print(f"La temperatura de 22°C se registró {frecuencia_22} veces.")
+</pre>
+
+<h3>Ejercicio 5: Conversión de Tupla a Lista</h3>
+
+<pre>
+colores = ("Rojo", "Verde")
+
+lista_temporal = list(colores)
+
+lista_temporal[0] = "Azul"
+
+colores = tuple(lista_temporal)
+
+print(colores)
+</pre>
+
+</section>
+
+<section>
+
+<h2>Parte 2 - Sets</h2>
+
+<h3>Ejercicio 1: Eliminación de Duplicados</h3>
+
+<pre>
+codigos_lista = ["A1", "B2", "A1", "C3", "B2"]
+
+codigos_unicos = set(codigos_lista)
+
+print(codigos_unicos)
+</pre>
+
+<h3>Ejercicio 2: add() y discard()</h3>
+
+<pre>
+laboratorio = set()
+
+laboratorio.add("Carlos")
+laboratorio.add("Ana")
+
+laboratorio.discard("Pedro")
+
+print(laboratorio)
+</pre>
+
+<h3>Ejercicio 3: intersection()</h3>
+
+<pre>
+parcial = {"Luis", "María", "Juan"}
+proyecto = {"María", "Pedro", "Juan"}
+
+excelencia = parcial.intersection(proyecto)
+
+print(excelencia)
+</pre>
+
+<h3>Ejercicio 4: union()</h3>
+
+<pre>
+grupo_a = {"Python", "Java"}
+grupo_b = {"Python", "C++"}
+
+todos_los_lenguajes = grupo_a.union(grupo_b)
+
+print(todos_los_lenguajes)
+</pre>
+
+<h3>Ejercicio 5: difference()</h3>
+
+<pre>
+matriculados = {"Ana", "Hugo", "Lucas", "Sara"}
+asistentes = {"Ana", "Lucas"}
+
+ausentes = matriculados.difference(asistentes)
+
+print(ausentes)
+</pre>
+
+</section>
+
+<section>
+
+<h2>Conclusión</h2>
+
+<p>
+Este trabajo permitió comprender el uso de las estructuras de datos
+Tuplas y Sets en Python, aplicando operaciones de acceso, conteo,
+desempaquetado, unión, intersección y diferencia.
+</p>
+
+</section>
+
+<footer>
+Trabajo realizado en Python
+</footer>
+
+</body>
+</html>
